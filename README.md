@@ -129,42 +129,33 @@ public class EduardoUlisses extends SoftwareEngineer {
 
 ---
 
-## 〔 `05` 〕 GITHUB STATS
+## 〔 `05` 〕 GITHUB STATS & TROPHIES
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=UlissesE&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0a0a1a&title_color=00f5ff&icon_color=7c3aed&text_color=a0a0b0&ring_color=00f5ff" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UlissesE&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0a0a1a&title_color=00f5ff&text_color=a0a0b0&hide=HTML,CSS" />
+<!-- Gerado pela Action .github/workflows/metrics.yml (stats, linguagens e conquistas) -->
+<img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=UlissesE&theme=tokyonight&hide_border=true&background=0a0a1a&stroke=00f5ff&ring=7c3aed&fire=f59e0b&currStreakLabel=00f5ff&sideLabels=a0a0b0&dates=a0a0b0&currStreakNum=ffffff&sideNums=ffffff" />
+<img src="https://streak-stats.demolab.com?user=UlissesE&theme=tokyonight&hide_border=true&background=0a0a1a&stroke=00f5ff&ring=7c3aed&fire=f59e0b&currStreakLabel=00f5ff&sideLabels=a0a0b0&dates=a0a0b0&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## 〔 `06` 〕 ACTIVITY GRAPH
+## 〔 `06` 〕 CONTRIBUTION GRAPH 3D
 
 <div align="center">
 
-[![Eduardo's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=UlissesE&bg_color=0a0a1a&color=00f5ff&line=7c3aed&point=f59e0b&area=true&area_color=00f5ff&hide_border=true&custom_title=Contribution%20Graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<!-- Gerado pela Action .github/workflows/profile-3d.yml -->
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
 
 </div>
 
 ---
 
-## 〔 `07` 〕 TROPHIES
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=UlissesE&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 〔 `08` 〕 SNAKE CONTRIBUTION
+## 〔 `07` 〕 SNAKE CONTRIBUTION
 
 <div align="center">
 
@@ -178,7 +169,7 @@ public class EduardoUlisses extends SoftwareEngineer {
 
 ---
 
-## 〔 `09` 〕 CONTATO
+## 〔 `08` 〕 CONTATO
 
 <div align="center">
 
